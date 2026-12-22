@@ -1,0 +1,6 @@
+account_id,alert_count,flagged_transactions,rules,account_risk
+A001,22,12,R02 R03,High
+A002,2,2,R01 R02,High
+A003,1,1,R06,High
+A004,1,1,R06,High
+A005,1,1,R01,High

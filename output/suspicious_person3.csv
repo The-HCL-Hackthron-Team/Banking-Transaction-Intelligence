@@ -1,0 +1,12 @@
+transaction_id,account_id,transaction_amount,detection_rule,risk_category,reason
+T0007,A001,550,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0008,A001,600,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0009,A001,650,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0010,A001,700,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0011,A001,750,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0013,A001,850,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0014,A001,900,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0015,A001,950,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0016,A001,1000,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0017,A001,1050,R02,Medium,Multiple transactions within 10 minutes; requires investigation
+T0022,A002,2200,R02,Medium,Multiple transactions within 10 minutes; requires investigation
